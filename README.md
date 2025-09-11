@@ -81,7 +81,22 @@ _Trích xuất văn bản & Sinh flashcard học tập từ PDF, Word, Ảnh, V�
 1. Mở `AI_ChuyenDoiSo.html`.  
 2. Upload một file PDF (bài học) hoặc ảnh chụp tài liệu.  
 3. Xem văn bản được OCR.  
-4. Sinh flashcard và xuất CSV.  
+4. Sinh flashcard và xuất CSV.
+
+---
+## 🔹 7. Kết quả
+
+<img width="1752" height="906" alt="image" src="https://github.com/user-attachments/assets/271ff2fb-c643-4ea2-89ca-d0674bd238d9" />
+<img width="1209" height="855" alt="image" src="https://github.com/user-attachments/assets/710c1512-efbc-46a7-bd8b-7282ada50ffa" />
+<img width="1113" height="885" alt="image" src="https://github.com/user-attachments/assets/47120d3a-8da7-49c6-9268-689d906c5614" />
+<img width="1420" height="795" alt="image" src="https://github.com/user-attachments/assets/24afcbd0-ea37-4afb-a10b-5a4ffd967d2f" />
+
+
+
+
+
+
+
 
 
 
