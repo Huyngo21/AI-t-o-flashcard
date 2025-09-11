@@ -83,8 +83,5 @@ _Trích xuất văn bản & Sinh flashcard học tập từ PDF, Word, Ảnh, V�
 3. Xem văn bản được OCR.  
 4. Sinh flashcard và xuất CSV.  
 
----
 
-✍️ **Tác giả**: Dự án phục vụ học tập & nghiên cứu AI ứng dụng trong Chuyển đổi số.  
-📌 Liên hệ: _(bổ sung thông tin cá nhân/nhóm tại đây nếu cần)_ 
 
